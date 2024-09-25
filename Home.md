@@ -1,9 +1,11 @@
 # Disciplina de Testes de Aplicações Mobile
 ## Aula 02: Configurando o ambiente
 
-Na aula 02, configuramos todo o ambiente e criamos o primeiro projeto.
+Na aula 02, configuramos todo o ambiente para teste e criamos o primeiro projeto.
 
 **Instalação:**
 1. Node v20.17.0
 2. java version 21.0.4 (LTS)
 3. Android Studio
+
+**Primeiro Projeto com Android Studio:**
