@@ -8,4 +8,6 @@ Na aula 02, configuramos todo o ambiente para teste e criamos o primeiro projeto
 2. java version 21.0.4 (LTS)
 3. Android Studio
 
-**Primeiro Projeto com Android Studio:**
+**- Criar um Projeto com Android Studio:**
+
+**- Criar um Projeto com React Native:**
